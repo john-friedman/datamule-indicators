@@ -4,7 +4,7 @@ Energy & Transportation,1,84,diversity_domestic
 Finance,1,79,diversity_domestic
 Industrial Applications and Services,1,54,diversity_domestic
 Life Sciences,1,71,diversity_domestic
-Manufacturing,1,50,diversity_domestic
+Manufacturing,1,49,diversity_domestic
 Real Estate & Construction,1,53,diversity_domestic
 Technology,1,44,diversity_domestic
 Trade & Services,1,46,diversity_domestic
@@ -12,19 +12,19 @@ Crypto Assets,1,19,equity_domestic
 Energy & Transportation,1,107,equity_domestic
 Finance,1,172,equity_domestic
 Industrial Applications and Services,1,122,equity_domestic
-Life Sciences,1,156,equity_domestic
-Manufacturing,1,115,equity_domestic
+Life Sciences,1,155,equity_domestic
+Manufacturing,1,114,equity_domestic
 Real Estate & Construction,1,137,equity_domestic
-Technology,1,140,equity_domestic
+Technology,1,139,equity_domestic
 Trade & Services,1,149,equity_domestic
 Crypto Assets,1,6,inclusion_domestic
 Energy & Transportation,1,104,inclusion_domestic
 Finance,1,138,inclusion_domestic
 Industrial Applications and Services,1,79,inclusion_domestic
 Life Sciences,1,54,inclusion_domestic
-Manufacturing,1,86,inclusion_domestic
+Manufacturing,1,85,inclusion_domestic
 Real Estate & Construction,1,62,inclusion_domestic
-Technology,1,101,inclusion_domestic
+Technology,1,100,inclusion_domestic
 Trade & Services,1,105,inclusion_domestic
 Energy & Transportation,1,12,diversity_international
 Finance,1,18,diversity_international
