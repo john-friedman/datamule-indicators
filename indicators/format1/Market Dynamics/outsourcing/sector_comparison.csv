@@ -2,7 +2,7 @@ ownerOrg,period,count,component
 Crypto Assets,1,13,domestic
 Energy & Transportation,1,94,domestic
 Finance,1,87,domestic
-Industrial Applications and Services,1,93,domestic
+Industrial Applications and Services,1,91,domestic
 Life Sciences,1,208,domestic
 Manufacturing,1,98,domestic
 Real Estate & Construction,1,74,domestic
@@ -14,5 +14,5 @@ Industrial Applications and Services,1,8,international
 Life Sciences,1,14,international
 Manufacturing,1,10,international
 Real Estate & Construction,1,1,international
-Technology,1,20,international
+Technology,1,19,international
 Trade & Services,1,6,international
