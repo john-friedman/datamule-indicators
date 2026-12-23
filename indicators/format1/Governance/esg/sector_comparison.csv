@@ -1,19 +1,19 @@
 ownerOrg,period,count,component
 Crypto Assets,1,37,environmental_domestic
-Energy & Transportation,1,447,environmental_domestic
+Energy & Transportation,1,446,environmental_domestic
 Finance,1,188,environmental_domestic
-Industrial Applications and Services,1,169,environmental_domestic
-Life Sciences,1,76,environmental_domestic
-Manufacturing,1,289,environmental_domestic
+Industrial Applications and Services,1,168,environmental_domestic
+Life Sciences,1,75,environmental_domestic
+Manufacturing,1,286,environmental_domestic
 Real Estate & Construction,1,302,environmental_domestic
 Technology,1,158,environmental_domestic
 Trade & Services,1,199,environmental_domestic
 Crypto Assets,1,44,social_domestic
 Energy & Transportation,1,214,social_domestic
 Finance,1,188,social_domestic
-Industrial Applications and Services,1,126,social_domestic
+Industrial Applications and Services,1,125,social_domestic
 Life Sciences,1,95,social_domestic
-Manufacturing,1,179,social_domestic
+Manufacturing,1,178,social_domestic
 Real Estate & Construction,1,157,social_domestic
 Technology,1,137,social_domestic
 Trade & Services,1,175,social_domestic
@@ -21,8 +21,8 @@ Crypto Assets,1,10,governance_domestic
 Energy & Transportation,1,111,governance_domestic
 Finance,1,190,governance_domestic
 Industrial Applications and Services,1,75,governance_domestic
-Life Sciences,1,94,governance_domestic
-Manufacturing,1,98,governance_domestic
+Life Sciences,1,93,governance_domestic
+Manufacturing,1,97,governance_domestic
 Real Estate & Construction,1,66,governance_domestic
 Technology,1,103,governance_domestic
 Trade & Services,1,85,governance_domestic
