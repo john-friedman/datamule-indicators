@@ -9,9 +9,9 @@ Real Estate & Construction,1,52,diversity_domestic
 Technology,1,43,diversity_domestic
 Trade & Services,1,44,diversity_domestic
 Crypto Assets,1,19,equity_domestic
-Energy & Transportation,1,106,equity_domestic
+Energy & Transportation,1,105,equity_domestic
 Finance,1,172,equity_domestic
-Industrial Applications and Services,1,120,equity_domestic
+Industrial Applications and Services,1,119,equity_domestic
 Life Sciences,1,154,equity_domestic
 Manufacturing,1,111,equity_domestic
 Real Estate & Construction,1,137,equity_domestic
@@ -40,7 +40,7 @@ Industrial Applications and Services,1,16,equity_international
 Life Sciences,1,17,equity_international
 Manufacturing,1,19,equity_international
 Real Estate & Construction,1,2,equity_international
-Technology,1,30,equity_international
+Technology,1,28,equity_international
 Trade & Services,1,9,equity_international
 Energy & Transportation,1,8,inclusion_international
 Finance,1,12,inclusion_international
@@ -48,5 +48,5 @@ Industrial Applications and Services,1,6,inclusion_international
 Life Sciences,1,5,inclusion_international
 Manufacturing,1,7,inclusion_international
 Real Estate & Construction,1,1,inclusion_international
-Technology,1,10,inclusion_international
+Technology,1,9,inclusion_international
 Trade & Services,1,1,inclusion_international
