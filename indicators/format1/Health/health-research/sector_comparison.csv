@@ -5,7 +5,6 @@ Manufacturing,1,2,ai_domestic
 Technology,1,1,ai_domestic
 Trade & Services,1,1,ai_domestic
 Life Sciences,1,2,ai_international
-Technology,1,2,ai_international
 Crypto Assets,1,4,orphan-drug_domestic
 Industrial Applications and Services,1,13,orphan-drug_domestic
 Life Sciences,1,458,orphan-drug_domestic
@@ -36,5 +35,5 @@ Energy & Transportation,1,1,healthcare-blockchain_international
 Finance,1,14,healthcare-blockchain_international
 Life Sciences,1,2,healthcare-blockchain_international
 Manufacturing,1,5,healthcare-blockchain_international
-Technology,1,9,healthcare-blockchain_international
+Technology,1,7,healthcare-blockchain_international
 Trade & Services,1,1,healthcare-blockchain_international

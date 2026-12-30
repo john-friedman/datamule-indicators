@@ -1,33 +1,33 @@
 ownerOrg,period,count,component
 Crypto Assets,1,2,power_domestic
-Energy & Transportation,1,105,power_domestic
+Energy & Transportation,1,104,power_domestic
 Finance,1,1,power_domestic
 Industrial Applications and Services,1,9,power_domestic
 Life Sciences,1,3,power_domestic
 Manufacturing,1,15,power_domestic
-Real Estate & Construction,1,2,power_domestic
+Real Estate & Construction,1,1,power_domestic
 Technology,1,4,power_domestic
 Trade & Services,1,3,power_domestic
-Energy & Transportation,1,101,fuel_domestic
+Energy & Transportation,1,100,fuel_domestic
 Finance,1,2,fuel_domestic
 Industrial Applications and Services,1,4,fuel_domestic
 Manufacturing,1,2,fuel_domestic
 Real Estate & Construction,1,1,fuel_domestic
 Technology,1,1,fuel_domestic
 Trade & Services,1,1,fuel_domestic
-Energy & Transportation,1,2,technology_domestic
+Energy & Transportation,1,1,technology_domestic
 Industrial Applications and Services,1,28,technology_domestic
 Life Sciences,1,81,technology_domestic
 Manufacturing,1,5,technology_domestic
 Real Estate & Construction,1,3,technology_domestic
 Technology,1,3,technology_domestic
-Energy & Transportation,1,88,services_domestic
+Energy & Transportation,1,87,services_domestic
 Finance,1,2,services_domestic
 Industrial Applications and Services,1,4,services_domestic
 Manufacturing,1,6,services_domestic
 Real Estate & Construction,1,1,services_domestic
 Technology,1,1,services_domestic
-Energy & Transportation,1,87,regulation_domestic
+Energy & Transportation,1,86,regulation_domestic
 Finance,1,1,regulation_domestic
 Industrial Applications and Services,1,10,regulation_domestic
 Life Sciences,1,6,regulation_domestic
@@ -36,17 +36,17 @@ Real Estate & Construction,1,2,regulation_domestic
 Technology,1,3,regulation_domestic
 Trade & Services,1,2,regulation_domestic
 Crypto Assets,1,1,fusion_domestic
-Energy & Transportation,1,4,fusion_domestic
+Energy & Transportation,1,3,fusion_domestic
 Industrial Applications and Services,1,2,fusion_domestic
 Manufacturing,1,1,fusion_domestic
 Technology,1,1,fusion_domestic
-Energy & Transportation,1,77,risk_domestic
+Energy & Transportation,1,76,risk_domestic
 Finance,1,2,risk_domestic
 Industrial Applications and Services,1,4,risk_domestic
 Manufacturing,1,3,risk_domestic
 Real Estate & Construction,1,2,risk_domestic
 Technology,1,4,risk_domestic
-Energy & Transportation,1,3,research_domestic
+Energy & Transportation,1,2,research_domestic
 Industrial Applications and Services,1,2,research_domestic
 Life Sciences,1,2,research_domestic
 Manufacturing,1,1,research_domestic
